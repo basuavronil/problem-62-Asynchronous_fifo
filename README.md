@@ -1,4 +1,4 @@
-# Asynchronous FIFO Architecture & Clock Domain Crossing (CDC)
+# Asynchronous FIFO Architecture & Clock Domain Crossing (CDC)   
 
 <img width="601" height="380" alt="image" src="https://github.com/user-attachments/assets/a75d107e-801b-44ae-b5c6-8c8ef249db89" />
    
