@@ -5,7 +5,7 @@
 
 ## Overview   
 An **Asynchronous FIFO (First-In, First-Out)** buffer is used to safely transfer data between two independent clock domains (`wr_clk` and `rd_clk`) that have no fixed phase or frequency relationship. Because signals cross between asynchronous clock domains, proper Clock Domain Crossing (CDC) techniques are mandatory to prevent metastability, data corruption, and false flag assertions (`full` / `empty`).
-   
+      
 ---   
 
 ## Key Components
